@@ -1,16 +1,49 @@
-# React + Vite
+# PhishSensePro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+PhishSensePro is an anti-phishing project developed for ideation of HackCrate 2026 build  24-hour hackathon going to held at Vellore Institute of Technology (VIT) Chennai . The project is aimed at detecting and preventing phishing attempts to enhance cybersecurity awareness and safety.
 
-Currently, two official plugins are available:
+## HackCrate 2026 - Event Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Event Dates:** January 9th - 10th, 2026
+- **Duration:** 24 hours
+- **Venue:** VIT Chennai Campus
+- **Total Prize Pool:** ₹50,000
+- **Teams:** Participants formed teams of 2-4 members
+- **Event Theme:** Innovation and technology solutions
+- **Objective:** Develop projects addressing key challenges in technology and society
+- **Event Website:** [HackCrate 2026 on Unstop](https://unstop.com/hackathons/hackcrate-2026-vellore-institute-of-technology-vit-chennai-1596442)
 
-## React Compiler
+## About PhishSensePro
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+PhishSensePro is designed to identify phishing websites and suspicious online activities using advanced detection algorithms. The project provides users with real-time analysis to protect their personal data and reduce cyber fraud risks.
 
-## Expanding the ESLint configuration
+### Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Real-time phishing detection
+- User-friendly interface for quick URL input and feedback
+- Visual indicators to alert users about suspicious links
+- Secure and privacy-focused design
+
+### Usage
+
+Access the live project here: [PhishSensePro](https://phishsensepro.vercel.app/)
+
+To use the tool, simply enter the URL you want to verify. The system will analyze the link and provide immediate risk assessment results.
+
+## Technologies Used
+
+- Web technologies (HTML, CSS, JavaScript)
+- Phishing detection algorithms
+- Frontend framework and libraries (details can be added based on actual stack)
+
+## Team
+
+- Developed as part of HackCrate 2026 participants from VIT Chennai.
+
+## License
+
+ MIT License
+
+---
+
+For more information about HackCrate 2026, visit the official event page linked above.
